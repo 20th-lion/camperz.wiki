@@ -28,7 +28,9 @@ Welcome to the camperz wiki!
 
 ### 4. PR + 이슈 close
 * PR템플릿을 이용해 PR을 보냅니다. 이때 이슈 넘버를 적어 자동 close합니다.
-* 리뷰어/라벨을 지정하여 등록합니다.
+* 리뷰어/어사이니/라벨을 지정하여 등록합니다.
+![image](https://user-images.githubusercontent.com/108520997/207485700-606f5244-b250-4fee-96c8-ea98223f451c.png)
+
 
 ### 5. merge + 원격 브랜치 삭제
 1. 코드리뷰를 받은 뒤엔 merge 합니다. 
